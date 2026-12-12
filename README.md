@@ -4,6 +4,9 @@
 
 This project focuses on analyzing retail sales data using Microsoft Excel. The objective is to identify sales trends, evaluate product category performance, and understand customer purchasing patterns through an interactive dashboard.
 
+<img width="1675" height="702" alt="image" src="https://github.com/user-attachments/assets/5dc9ef11-b54a-4a0e-8b84-ff13884dafc3" />
+
+
 ## Objectives
 
 - Analyze overall retail sales performance.
